@@ -1,0 +1,6 @@
+dataset/
+dataset_split/
+small_dataset/
+.venv/
+__pycache__/
+*.pyccats_dogs.zip
