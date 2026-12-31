@@ -28,13 +28,13 @@ A Deep Learning project that classifies images into Cats and Dogs using Convolut
 
 \### Cat
 
-!\[Cat Image](8686.jpg)
+!\[Cat Image](Sample Image\cat.jpg)
 
 
 
 \### Dog
 
-!\[Dog Image](2722.jpg)
+!\[Dog Image](Sample Image\dog.jpg)
 
 
 
